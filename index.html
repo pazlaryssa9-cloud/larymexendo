@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>+ Empregos SGA - O Guia de Negócios e Empregos de São Gonçalo do Amarante</title>
+    
+    <!-- Importa a fonte Poppins do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /*
+        * CSS INTEGRADO AQUI
+        *
+        * Este CSS foi reajustado para garantir uma experiência de usuário
+        * fluida e consistente tanto em dispositivos móveis quanto em desktops.
+        */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* Design do cabeçalho */
+        header {
+            background-color: #ffffff;
+            color: #0e3562;
+            padding: 2rem 1rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            width: 150px;
+            height: auto;
+        }
+        
+        .logo img {
+            width: 100%;
+            height: auto;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        header p {
+            margin: 0.5rem 0 0;
+            font-size: 1rem;
+        }
+
+        /* Banner gradiente */
+        .gradient-banner {
+            width: 100%;
+            height: 10px;
+            background: linear-gradient(to right, #e74c3c, #1abc9c, #f1c40f);
+        }
+
+        main {
+            padding: 2rem 1rem;
+            max-width: 900px;
+            margin: auto;
+            background-color: #f2fff5;
+        }
+        
+        /* Seções da página */
+        section {
+            margin-bottom: 2rem;
+        }
+
+        .busca, .secao-empregos, .secao-enviar-vaga {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        /* Layout responsivo para a busca */
+        .busca form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .busca input[type="text"] {
+            width: 100%;
+            padding: 0.8rem;
+            font-size: 1rem;
+            border: 2px solid #ccc;
+            border-radius: 25px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .busca input[type="text"]:focus {
+            border-color: #1271af;
+        }
+
+        .busca button {
+            width: 100%;
+            padding: 0.8rem 2rem;
+            font-size: 1rem;
+            background-color: #1271af;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .busca button:hover {
+            background-color: #0f5b90;
+        }
+
+        /* Lista de negócios */
+        .lista-negocios {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .negocio {
+            background-color: #ffffff;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .negocio:hover {
+            transform: translateY(-5px);
+        }
+
+        .negocio h2 {
+            margin: 0 0 0.5rem;
+            color: #1271af;
+        }
+
+        .negocio p {
+            margin: 0.3rem 0;
+        }
+
+        .negocio a {
+            color: #1271af;
+            text-decoration: none;
+        }
+        
+        .negocio a:hover {
+            text-decoration: underline;
+        }
+        
+        .negocio .categoria {
+            font-style: italic;
+            color: #666;
+        }
+        
+        /* Estilos da seção de empregos */
+        .secao-empregos {
+            background-color: #e8f4fa;
+            padding: 2rem;
+            border-radius: 10px;
+        }
+        
+        .secao-empregos h2 {
+            color: #1271af;
+            margin-bottom: 1rem;
+        }
+        
+        .vaga-emprego {
+            background-color: #ffffff;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+
+        .vaga-emprego h3 {
+            margin-top: 0;
+        }
+        
+        /* Botão "Ver Mapa" */
+        .vaga-emprego .btn-mapa {
+            background-color: #1271af;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            margin-top: 1rem;
+            transition: background-color 0.3s;
+        }
+        
+        .vaga-emprego .btn-mapa:hover {
+            background-color: #0f5b90;
+        }
+
+        /* Estilos da seção de avaliações */
+        .avaliacoes {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid #eee;
+        }
+        
+        .avaliacao-item {
+            background-color: #f9f9f9;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        
+        .avaliacao-item p {
+            margin: 0;
+        }
+        
+        .avaliacao-item .autor {
+            font-weight: bold;
+            color: #1271af;
+        }
+
+        .avaliacao-item .nota {
+            font-style: italic;
+            color: #e74c3c;
+        }
+        
+        /* Estilos do formulário de avaliação */
+        .review-form {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            display: none; /* Inicia minimizado */
+        }
+
+        .review-form input,
+        .review-form textarea {
+            width: 100%;
+            padding: 0.5rem;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .review-form input[type="number"] {
+            width: 80px;
+        }
+
+        .review-form button {
+            background-color: #1271af;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .review-form button:hover {
+            background-color: #0f5b90;
+        }
+
+        /* Estilo do botão para mostrar o formulário */
+        .btn-toggle-review, .btn-toggle-job-form {
+            background-color: #1271af;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 1rem;
+        }
+
+        .btn-toggle-review:hover, .btn-toggle-job-form:hover {
+            background-color: #0f5b90;
+        }
+
+        /* Estilo da mensagem de sucesso */
+        .success-message {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 5px;
+            margin-top: 1rem;
+            text-align: center;
+            display: none;
+        }
+        
+        /* Rodapé em azul escuro */
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #0e3562;
+            color: white;
+            margin-top: 2rem;
+        }
+        
+        /* Media Queries para responsividade */
+        @media (min-width: 600px) {
+            header {
+                flex-direction: row;
+                justify-content: flex-start; /* Alinha o conteúdo à esquerda */
+                gap: 2rem;
+                padding-top: 2rem;
+                padding-bottom: 2rem;
+                padding-left: 2rem;
+            }
+            
+            header .logo {
+                width: 200px;
+            }
+
+            header .logo, header h1, header p {
+                margin: 0;
+            }
+            
+            header .header-text {
+                display: flex;
+                flex-direction: column;
+                text-align: left;
+            }
+            
+            header h1 {
+                font-size: 2.5rem;
+            }
+            
+            header p {
+                font-size: 1.1rem;
+            }
+            
+            .busca form {
+                flex-direction: row;
+                align-items: center;
+            }
+            
+            .busca input[type="text"] {
+                width: 70%;
+            }
+
+            .busca button {
+                width: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="https://saogoncalodoamarante.ce.gov.br/imagens/logo.png?time=1756316410" alt="Prefeitura de São Gonçalo do Amarante">
+        </div>
+        <div class="header-text">
+            <h1>+ Empregos SGA</h1>
+            <p>O seu guia de negócios, serviços e empregos em São Gonçalo do Amarante.</p>
+        </div>
+    </header>
+    
+    <!-- Banner gradiente -->
+    <div class="gradient-banner"></div>
+
+    <main>
+        <!-- Seção de busca de negócios -->
+        <section class="busca">
+            <form id="searchForm" onsubmit="event.preventDefault(); searchBusinesses();">
+                <input type="text" id="searchInput" placeholder="Busque por nome, serviço ou categoria...">
+                <button type="submit">Buscar</button>
+            </form>
+        </section>
+
+        <!-- Seção de lista de negócios -->
+        <section class="lista-negocios" id="listaNegocios">
+            <!-- Os cartões de negócio serão renderizados aqui pelo JS -->
+        </section>
+        
+        <!-- Seção de empregos -->
+        <section class="secao-empregos" id="secao-empregos">
+            <h2>Vagas de Emprego em Destaque</h2>
+            <div id="listaVagas">
+                <!-- Vagas de emprego serão renderizadas aqui -->
+            </div>
+        </section>
+
+        <!-- Nova seção para envio de vagas -->
+        <section class="secao-enviar-vaga">
+            <h2>Cadastre uma Vaga de Emprego</h2>
+            <button class="btn-toggle-job-form" onclick="toggleJobForm()">Adicionar Vaga</button>
+            <div class="review-form" id="jobForm">
+                <form onsubmit="event.preventDefault(); submitJobForm(event);">
+                    <input type="text" id="jobTitle" placeholder="Título da Vaga" required>
+                    <input type="text" id="jobCompany" placeholder="Empresa" required>
+                    <textarea id="jobDescription" placeholder="Descrição da vaga" required></textarea>
+                    <input type="text" id="jobContact" placeholder="E-mail ou Telefone de Contato" required>
+                    <button type="submit">Enviar Vaga</button>
+                </form>
+            </div>
+            <div class="success-message" id="jobSuccessMessage"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SGA Conecta - Ceará, Brasil</p>
+    </footer>
+
+    <script>
+        /*
+        * JAVASCRIPT AQUI
+        */
+
+        // Array simulando um banco de dados de negócios
+        const negocios = [
+            { 
+                nome: "Restaurante Sabor da Vila", 
+                categoria: "Alimentação", 
+                descricao: "Oferece pratos típicos da culinária cearense. Ponto de referência para a comunidade local.", 
+                contato: "(85) 99999-9999", 
+                localizacao: "Rua das Flores, 123 - Centro",
+                fotos: [],
+                avaliacoes: [
+                    { autor: "João", nota: 5, comentario: "Comida deliciosa e atendimento excelente!" },
+                    { autor: "Maria", nota: 4, comentario: "Ambiente agradável, mas demorou um pouco para servir." }
+                ]
+            },
+            { 
+                nome: "Bar do Ezequiel", 
+                categoria: "Bares", 
+                descricao: "Um dos bares mais tradicionais da região.", 
+                contato: "(85) 88888-8888", 
+                localizacao: "Av. Principal, 456 - Carapebas",
+                fotos: [],
+                avaliacoes: [
+                    { autor: "Pedro", nota: 5, comentario: "O melhor bar para encontrar os amigos. Cerveja sempre gelada!" },
+                    { autor: "Ana", nota: 3, comentario: "Falta um pouco de variedade no cardápio." }
+                ]
+            },
+            { 
+                nome: "Ateliê de Costura da Maria", 
+                categoria: "Vestuário e Serviços", 
+                descricao: "Criação e conserto de roupas sob medida. Valoriza a arte da costura local.", 
+                contato: "(85) 77777-7777", 
+                localizacao: "Rua da Paz, 789 - Siupé",
+                fotos: [],
+                avaliacoes: [
+                    { autor: "Carla", nota: 5, comentario: "A Maria é uma artista. Deixou meu vestido impecável!" }
+                ]
+            },
+            { 
+                nome: "Padaria Pão Quente", 
+                categoria: "Alimentação", 
+                descricao: "Pães e doces frescos todos os dias. O melhor café da manhã da região.", 
+                contato: "(85) 66666-6666", 
+                localizacao: "Rua Central, 101 - Taíba",
+                fotos: [],
+                avaliacoes: [
+                    { autor: "Lucas", nota: 4, comentario: "Pães sempre fresquinhos, mas o local é um pouco pequeno." }
+                ]
+            },
+            { 
+                nome: "Loja de Artesanato do João", 
+                categoria: "Artesanato e Decoração", 
+                descricao: "Peças de artesanato feitas à mão, representando a cultura local. Perfeito para lembranças.", 
+                contato: "(85) 55555-5555", 
+                localizacao: "Praça da Igreja, 222 - Centro",
+                fotos: [],
+                avaliacoes: []
+            },
+            {
+                nome: "Clínica de Fisioterapia Mover Bem",
+                categoria: "Saúde e Bem-estar",
+                descricao: "Tratamentos para reabilitação física, fisioterapia esportiva e pilates. Profissionais qualificados.",
+                contato: "(85) 94444-4444",
+                localizacao: "Rua do Mar, 333 - Taíba",
+                fotos: [],
+                avaliacoes: [
+                    { autor: "Rafaela", nota: 5, comentario: "Recuperei meu joelho super rápido. Recomendo muito!" }
+                ]
+            },
+            {
+                nome: "Construções SGA Ltda.",
+                categoria: "Construção e Reforma",
+                descricao: "Empresa de construção civil, reformas e projetos arquitetônicos. Da fundação ao acabamento.",
+                contato: "(85) 93333-3333",
+                localizacao: "Av. do Porto, 500 - Pecém",
+                fotos: [],
+                avaliacoes: [
+                    { autor: "Fernando", nota: 4, comentario: "Fizeram a reforma da minha casa. Ótimo trabalho, mas demoraram um pouco na entrega." },
+                    { autor: "Joana", nota: 5, comentario: "Profissionais excelentes e muito atenciosos. Satisfeita com o resultado." }
+                ]
+            },
+            {
+                nome: "Academia Força Total",
+                categoria: "Esportes e Lazer",
+                descricao: "Equipamentos modernos, aulas de zumba, spinning e funcional. Personal trainers à disposição.",
+                contato: "(85) 92222-2222",
+                localizacao: "Rua Principal, 1500 - Sede",
+                fotos: [],
+                avaliacoes: []
+            }
+        ];
+
+        // Array simulando um banco de dados de vagas de emprego
+        const vagas = [
+            {
+                titulo: "Desenvolvedor Web Júnior",
+                empresa: "Tech Solutions",
+                descricao: "Buscamos um desenvolvedor para trabalhar com HTML, CSS e JavaScript. Vaga presencial em São Gonçalo do Amarante.",
+                contato: "vagas@techsolutions.com",
+                localizacao: "Rua das Laranjeiras, 50 - Pecém"
+            },
+            {
+                titulo: "Atendente de Loja",
+                empresa: "Moda & Estilo",
+                descricao: "Vaga para atendente de loja com experiência em vendas. Proativo e com bom relacionamento com clientes.",
+                contato: "rh@modaeestilo.com",
+                localizacao: "Av. do Comércio, 300 - Siupé"
+            },
+            {
+                titulo: "Gerente de Vendas",
+                empresa: "Lojas Mais",
+                descricao: "Experiência em liderança de equipe, foco em resultados e atendimento ao cliente. Vaga presencial.",
+                contato: "gerencia@lojasmais.com.br",
+                localizacao: "Rua dos Coqueiros, 200 - Pecém"
+            },
+            {
+                titulo: "Técnico em Eletricidade",
+                empresa: "SGA Eletro",
+                descricao: "Manutenção de sistemas elétricos residenciais e comerciais. Necessário CREA e CNH.",
+                contato: "contato@sgaeletro.com.br",
+                localizacao: "Avenida Central, 55 - Centro"
+            },
+            {
+                titulo: "Recepcionista",
+                empresa: "Clínica Saúde Já",
+                descricao: "Atendimento ao público, agendamento de consultas e organização de documentos. Proatividade e boa comunicação.",
+                contato: "rh@saudeja.com",
+                localizacao: "Rua do Hospital, 15 - Sede"
+            }
+        ];
+
+        // Função para remover acentos e converter para minúsculas
+        function normalizeString(str) {
+            return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+        }
+
+        // Função para exibir os negócios na página
+        function exibirNegocios(negociosParaExibir) {
+            const listaNegocios = document.getElementById('listaNegocios');
+            listaNegocios.innerHTML = ''; // Limpa a lista
+
+            if (negociosParaExibir.length === 0) {
+                listaNegocios.innerHTML = '<p>Nenhum negócio encontrado.</p>';
+                return;
+            }
+
+            negociosParaExibir.forEach(negocio => {
+                const divNegocio = document.createElement('div');
+                divNegocio.classList.add('negocio');
+                
+                // Constrói a galeria de fotos
+                let galeriaHTML = '';
+                if (negocio.fotos && negocio.fotos.length > 0) {
+                    galeriaHTML = '<div class="galeria-fotos">';
+                    negocio.fotos.forEach(fotoUrl => {
+                        galeriaHTML += `<img src="${fotoUrl}" alt="Foto de ${negocio.nome}" onerror="this.src='https://placehold.co/150x150/ccc/ffffff?text=Sem+Imagem'">`;
+                    });
+                    galeriaHTML += '</div>';
+                }
+
+                // Constrói a seção de avaliações
+                let avaliacoesHTML = '';
+                if (negocio.avaliacoes && negocio.avaliacoes.length > 0) {
+                    avaliacoesHTML = '<div class="avaliacoes">';
+                    negocio.avaliacoes.forEach(avaliacao => {
+                        avaliacoesHTML += `
+                            <div class="avaliacao-item">
+                                <p class="autor"><strong>${avaliacao.autor}</strong></p>
+                                <p><strong>Nota:</strong> <span class="nota">${avaliacao.nota}</span>/5</p>
+                                <p>${avaliacao.comentario}</p>
+                            </div>
+                        `;
+                    });
+                    avaliacoesHTML += '</div>';
+                } else {
+                    avaliacoesHTML = '<div class="avaliacoes"><p>Ainda não há avaliações para este negócio.</p></div>';
+                }
+
+                const normalizedName = normalizeString(negocio.nome);
+
+                divNegocio.innerHTML = `
+                    <h2>${negocio.nome}</h2>
+                    <p class="categoria">${negocio.categoria}</p>
+                    <p class="descricao">${negocio.descricao}</p>
+                    <p class="contato">Telefone: <a href="tel:${negocio.contato}">${negocio.contato}</a></p>
+                    <p class="localizacao">${negocio.localizacao}</p>
+                    ${galeriaHTML}
+                    <a href="#avaliacoes_${normalizedName}" onclick="event.preventDefault(); showComments('${normalizedName}');">Leia as Avaliações</a>
+                    
+                    <!-- Botão para mostrar o formulário de avaliação -->
+                    <button class="btn-toggle-review" onclick="toggleReviewForm('${normalizedName}')">Avaliar</button>
+                    
+                    <div id="avaliacoes_${normalizedName}" style="display:none;">${avaliacoesHTML}</div>
+                    
+                    <!-- Formulário para adicionar uma nova avaliação, inicialmente oculto -->
+                    <div class="review-form" id="reviewForm_${normalizedName}">
+                        <h3>Deixe sua Avaliação</h3>
+                        <form onsubmit="event.preventDefault(); submitReview(event, '${normalizedName}');">
+                            <input type="text" id="reviewAuthor_${normalizedName}" placeholder="Seu nome" required>
+                            <textarea id="reviewComment_${normalizedName}" placeholder="Seu comentário" required></textarea>
+                            <input type="number" id="reviewRating_${normalizedName}" placeholder="Nota (1-5)" min="1" max="5" required>
+                            <button type="submit">Enviar Avaliação</button>
+                        </form>
+                    </div>
+                `;
+                listaNegocios.appendChild(divNegocio);
+            });
+        }
+        
+        // Função para mostrar/esconder as avaliações
+        function showComments(negocioId) {
+            const comentariosDiv = document.getElementById(`avaliacoes_${negocioId}`);
+            if (comentariosDiv) {
+                comentariosDiv.style.display = comentariosDiv.style.display === 'none' ? 'block' : 'none';
+            }
+        }
+        
+        // Função para mostrar/esconder o formulário de avaliação
+        function toggleReviewForm(normalizedName) {
+            const formDiv = document.getElementById(`reviewForm_${normalizedName}`);
+            formDiv.style.display = formDiv.style.display === 'none' ? 'flex' : 'none';
+        }
+        
+        // Função para submeter uma nova avaliação
+        function submitReview(event, normalizedName) {
+            event.preventDefault(); // Impede o envio padrão do formulário
+            
+            const authorInput = document.getElementById(`reviewAuthor_${normalizedName}`);
+            const commentInput = document.getElementById(`reviewComment_${normalizedName}`);
+            const ratingInput = document.getElementById(`reviewRating_${normalizedName}`);
+            
+            const newAuthor = authorInput.value;
+            const newComment = commentInput.value;
+            const newRating = parseInt(ratingInput.value);
+
+            // Validação simples
+            if (newRating < 1 || newRating > 5) {
+                const messageDiv = document.createElement('div');
+                messageDiv.classList.add('success-message');
+                messageDiv.style.backgroundColor = '#f8d7da'; // Cor de fundo para erro
+                messageDiv.style.color = '#721c24'; // Cor do texto para erro
+                messageDiv.textContent = 'A nota deve ser entre 1 e 5.';
+                messageDiv.style.display = 'block';
+                event.target.closest('.negocio').appendChild(messageDiv);
+                setTimeout(() => messageDiv.remove(), 3000);
+                return;
+            }
+
+            // Encontra o negócio correto no array
+            const negocioIndex = negocios.findIndex(n => normalizeString(n.nome) === normalizedName);
+            if (negocioIndex !== -1) {
+                const newReview = {
+                    autor: newAuthor,
+                    nota: newRating,
+                    comentario: newComment
+                };
+                negocios[negocioIndex].avaliacoes.push(newReview);
+                
+                // Exibe uma mensagem de sucesso
+                const messageDiv = document.createElement('div');
+                messageDiv.classList.add('success-message');
+                messageDiv.textContent = 'Avaliação enviada com sucesso! A página será atualizada.';
+                messageDiv.style.display = 'block';
+                event.target.closest('.negocio').appendChild(messageDiv);
+
+                // Limpa os campos do formulário
+                authorInput.value = '';
+                commentInput.value = '';
+                ratingInput.value = '';
+
+                // Re-renderiza os negócios para mostrar a nova avaliação
+                setTimeout(() => {
+                    exibirNegocios(negocios);
+                }, 2000);
+            }
+        }
+
+        // Função para exibir as vagas de emprego
+        function exibirVagas(vagasParaExibir) {
+            const listaVagas = document.getElementById('listaVagas');
+            listaVagas.innerHTML = ''; // Limpa a lista
+
+            if (vagasParaExibir.length === 0) {
+                listaVagas.innerHTML = '<p>Nenhuma vaga de emprego disponível no momento.</p>';
+                return;
+            }
+
+            vagasParaExibir.forEach(vaga => {
+                // Encode a localização para usar na URL do Google Maps
+                const localizacaoEncoded = encodeURIComponent(vaga.localizacao);
+                const googleMapsUrl = `https://www.google.com/maps/place/${localizacaoEncoded}`;
+                
+                const divVaga = document.createElement('div');
+                divVaga.classList.add('vaga-emprego');
+                divVaga.innerHTML = `
+                    <h3>${vaga.titulo}</h3>
+                    <p><strong>Empresa:</strong> ${vaga.empresa}</p>
+                    <p>${vaga.descricao}</p>
+                    <p><strong>Contato:</strong> ${vaga.contato}</p>
+                    <a href="${googleMapsUrl}" target="_blank" class="btn-mapa">Ver Mapa</a>
+                `;
+                listaVagas.appendChild(divVaga);
+            });
+        }
+        
+        // Função para mostrar/esconder o formulário de envio de vagas
+        function toggleJobForm() {
+            const formDiv = document.getElementById('jobForm');
+            formDiv.style.display = formDiv.style.display === 'none' ? 'flex' : 'none';
+        }
+
+        // Função para submeter uma nova vaga de emprego
+        function submitJobForm(event) {
+            event.preventDefault();
+            
+            const jobTitle = document.getElementById('jobTitle').value;
+            const jobCompany = document.getElementById('jobCompany').value;
+            const jobDescription = document.getElementById('jobDescription').value;
+            const jobContact = document.getElementById('jobContact').value;
+            
+            // Cria um novo objeto de vaga
+            const novaVaga = {
+                titulo: jobTitle,
+                empresa: jobCompany,
+                descricao: jobDescription,
+                contato: jobContact,
+                localizacao: "São Gonçalo do Amarante" // Localização padrão
+            };
+            
+            vagas.unshift(novaVaga); // Adiciona a nova vaga no início do array
+
+            // Limpa os campos do formulário
+            document.getElementById('jobTitle').value = '';
+            document.getElementById('jobCompany').value = '';
+            document.getElementById('jobDescription').value = '';
+            document.getElementById('jobContact').value = '';
+            
+            // Exibe mensagem de sucesso
+            const messageDiv = document.getElementById('jobSuccessMessage');
+            messageDiv.textContent = 'Vaga de emprego enviada com sucesso! A página será atualizada.';
+            messageDiv.style.display = 'block';
+            
+            // Re-renderiza a lista de vagas para mostrar a nova
+            setTimeout(() => {
+                exibirVagas(vagas);
+                messageDiv.style.display = 'none';
+            }, 2000);
+        }
+
+        // Função de busca para negócios
+        function searchBusinesses() {
+            const searchTerm = normalizeString(document.getElementById('searchInput').value);
+            const resultados = negocios.filter(negocio => {
+                return (
+                    normalizeString(negocio.nome).includes(searchTerm) ||
+                    normalizeString(negocio.categoria).includes(searchTerm) ||
+                    normalizeString(negocio.descricao).includes(searchTerm) ||
+                    normalizeString(negocio.localizacao).includes(searchTerm)
+                );
+            });
+            exibirNegocios(resultados);
+        }
+
+        // Exibe todos os negócios e vagas quando a página carrega
+        document.addEventListener('DOMContentLoaded', () => {
+            exibirNegocios(negocios);
+            exibirVagas(vagas);
+
+            // Adiciona um event listener para a tecla "Enter" no campo de busca
+            document.getElementById('searchInput').addEventListener('keyup', function(event) {
+                if (event.key === 'Enter') {
+                    searchBusinesses();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
